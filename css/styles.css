@@ -1,0 +1,861 @@
+/* CSS colors */
+:root {
+  --bg: #1b1b1b;
+  --black: #000000;
+  --blue: #0b3d91;
+  --white: #ffffff;
+  --gray: #808080;
+  --line: #d9d9d9;
+  --orange: #fc3d21;
+  --foot: #020307;
+  --max: 1440px;
+}
+
+/* CSS Reset */
+* {
+  box-sizing: border-box;
+  list-style: none;
+}
+
+/* CSS NASA */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--white);
+  font-family: "Public Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.site {
+  width: min(100%, var(--max));
+  margin: 0 auto;
+  background: var(--bg);
+}
+
+.menu {
+  min-height: 100px;
+  padding: 0 38px;
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr) 259px;
+  gap: 16px;
+  align-items: center;
+  background: var(--black);
+}
+
+.logo-wrap {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+}
+
+.logo {
+  width: 140px;
+  height: 136px;
+  margin-top: 6px;
+  margin-left: 78px;
+  margin-bottom: -42px;
+  flex-shrink: 0;
+}
+
+header h1 a {
+  display: block;
+  width: 184px;
+  color: #FFF;
+  font-family: "Public Sans";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+/*CSS do Menu Principal*/
+nav ul {
+    width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+nav ul li {
+  display: flex;
+  flex-direction: row;
+}
+
+.links {
+  display: flex;
+  justify-self: center;
+  align-items: center;
+}
+
+.links a {
+  
+  position: relative;
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+  gap: 30px;
+}
+
+.links a.on::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -15px;
+  width: 100%;
+  height: 3px;
+  background: var(--orange);
+}
+
+.links a:hover {
+  color: #fc3d21;
+}
+
+.icon {
+  display: none;
+}
+
+/* CSS Barra de Busca */
+.search {
+  width: 259px;
+  height: 40px;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+}
+
+.search input {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #1e1e1e;
+  font-size: 16px;
+}
+
+.search input::placeholder {
+  color: #b3b3b3;
+}
+
+.search button {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: #1e1e1e;
+  font-size: 28px;
+  line-height: 1;
+}
+
+
+
+.time-box {
+  min-height: 160px;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+}
+
+.time-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.time-numbers {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.time-labels {
+  width: 223px;
+  margin-top: 4px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  font-size: 10px;
+  text-align: center;
+  color: var(--gray);
+}
+
+.time-date {
+  margin: 12px 0 0;
+  font-size: 12px;
+  line-height: 1;
+}
+
+
+.hero {
+  position: relative;
+  min-height: 540px;
+  overflow: hidden;
+  background: #020001;
+}
+
+.hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.hero-shadow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(2, 0, 1, 1) 0%, rgba(2, 0, 1, 0.76) 19%, rgba(2, 0, 1, 0) 44%);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  width: 508px;
+  padding: 294px 0 0 72px;
+}
+
+.hero-text h1 {
+  margin: 0 0 28px;
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 800;
+}
+
+.hero-text p {
+  margin: 0 0 24px;
+  font-size: 18px;
+  line-height: 1.12;
+}
+
+.hero-text a {
+  font-size: 20px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+/*CSS ABa*/
+
+button.active {
+  font-weight: 700;
+  color: #0b3d91;
+}
+
+.ship {
+  background: var(--white);
+  color: var(--black);
+}
+
+.ship-menu {
+  min-height: 64px;
+  padding: 0 42px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+  overflow-x: auto;
+}
+
+.tab {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 20px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.tab.on {
+  font-weight: 800;
+}
+
+.ship-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 760px);
+  align-items: stretch;
+}
+
+.ship-text {
+  padding: 28px 40px 28px 43px;
+}
+
+.ship-text h2,
+.title h2,
+.mission-text h2,
+.foot-left h2 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.05;
+  font-weight: 800;
+}
+
+.ship-text p,
+.title p,
+.mission-text p,
+.foot-left p {
+  margin: 18px 0 0;
+  font-size: 18px;
+  line-height: 1.12;
+}
+
+.ship-text .bold {
+  font-weight: 600;
+}
+
+.ship-text a {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.ship-img-box {
+  min-height: 436px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ship-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.crew {
+  padding: 40px 60px;
+  background: #1f1f1f;
+}
+
+.title {
+  max-width: 1010px;
+}
+
+.cards {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 23px;
+}
+
+.card {
+  min-width: 0;
+}
+
+.photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 310 / 230;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.photo-1 img {
+  transform: scale(1.16);
+  object-position: center 14%;
+}
+
+.photo-2 img {
+  transform: scale(1.16);
+  object-position: center 14%;
+}
+
+.photo-3 img {
+  transform: scale(1.16);
+  object-position: center 14%;
+}
+
+.photo-4 img {
+  width: 100%;
+  transform: scale(1.16);
+  object-position: center 14%;
+}
+
+.card h3 {
+  margin: 20px 0 0;
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 800;
+}
+
+.card p {
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 20px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.mission {
+  position: relative;
+  min-height: 600px;
+  background: var(--black);
+  overflow: hidden;
+}
+
+.mission-left {
+  position: absolute;
+  inset: 0;
+}
+
+.mission-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.mission-right {
+  position: relative;
+  z-index: 1;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.72) 30%, rgba(0, 0, 0, 0.32) 62%, rgba(0, 0, 0, 0.15) 100%);
+}
+
+.mission-text {
+  width: 660px;
+  max-width: 100%;
+  padding: 36px 60px 36px 60px;
+  margin: 0 auto;
+}
+
+.mission-text p {
+  margin-top: 12px;
+}
+
+.foot {
+  display: grid;
+  grid-template-columns: minmax(320px, 760px) minmax(320px, 680px);
+  background: var(--foot);
+}
+
+.foot-left {
+  padding: 224px 45px 32px;
+}
+
+.nasa {
+  width: 98px;
+  height: 80px;
+  margin-bottom: 19px;
+}
+
+.foot-left a {
+  display: block;
+  margin-top: 18px;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.foot-left a:last-child {
+  font-weight: 700;
+}
+
+.foot-right {
+  position: relative;
+  min-height: 570px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.foot-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+/* CSS do Form*/
+
+.form {
+  position: absolute;
+  top: 134px;
+  right: 45px;
+  width: 320px;
+  max-width: calc(100% - 48px);
+  padding: 24px;
+  display: grid;
+  gap: 24px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.form label {
+  display: grid;
+  gap: 8px;
+  color: #1e1e1e;
+  font-size: 16px;
+}
+
+.form input,
+.form textarea, .form select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  color: #1e1e1e;
+  outline: 0;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: #b3b3b3;
+}
+
+.form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.form button, .form input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #2c2c2c;
+  border-radius: 8px;
+  background: var(--orange);
+  color: #f5f5f5;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* CSS Responsivo */
+
+@media (max-width: 1300px) {
+  .menu {
+    padding: 24px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .logo {
+    width: 100px;
+    height: 98px;
+    margin: 0;
+    margin-left: 0;
+  }
+
+  /* CSS do Menu */
+  .menu {
+    flex-wrap: wrap;
+    flex-direction: row;
+  }
+
+  .links {
+    display: none;
+  }
+
+  .responsive {
+    display: block;
+  }
+
+  nav ul{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav ul li {
+    margin-bottom: 10px;
+  }
+
+  .links a.on::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -25px;
+    width: 100%;
+    height: 3px;
+    background: var(--orange);
+    margin-bottom: 25px;
+}
+
+ .icon, a.icon {
+    font-size: 35px;
+    margin-right: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+    text-align: right;
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+
+  .links {
+    justify-self: start;
+    flex-wrap: wrap;
+    gap: 18px 24px;
+  }
+
+  .search {
+    justify-self: stretch;
+    width: 100%;
+  }
+
+  .hero {
+    min-height: 540px;
+  }
+
+  .hero-shadow {
+    background: linear-gradient(180deg, rgba(2, 0, 1, 0.18) 0%, rgba(2, 0, 1, 0.82) 70%, rgba(2, 0, 1, 1) 100%);
+  }
+
+  .hero-text {
+    width: min(540px, calc(100% - 48px));
+    padding: 48px 24px 320px;
+  }
+
+  .ship-box,
+  .mission,
+  .foot {
+    grid-template-columns: 1fr;
+  }
+
+  .mission {
+    min-height: 0;
+  }
+
+  .mission-right {
+    min-height: 600px;
+  }
+
+  .ship-text,
+  .crew,
+  .mission-text,
+  .foot-left {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .ship-img-box,
+  .mission-left {
+    min-height: 360px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .foot-left {
+    padding-top: 72px;
+  }
+
+  .foot-right {
+    min-height: 520px;
+  }
+
+  .foot-bg {
+    object-position: center center;
+  }
+}
+
+@media (max-width: 700px) {
+  .menu {
+    padding: 20px 16px;
+  }
+
+  .logo {
+    width: 70px;
+    height: 74px;
+  }
+
+  .time-numbers {
+    gap: 4px;
+    font-size: 28px;
+  }
+
+  .time-title,
+  .time-date {
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero-img {
+    object-position: center 38%;
+  }
+
+  .hero-text {
+    width: min(420px, calc(100% - 32px));
+    padding: 36px 16px 220px;
+  }
+
+  .hero-text h1,
+  .ship-text h2,
+  .title h2,
+  .mission-text h2,
+  .foot-left h2 {
+    font-size: 28px;
+  }
+
+  .hero-text p,
+  .ship-text p,
+  .title p,
+  .mission-text p,
+  .foot-left p,
+  .card p,
+  .foot-left a {
+    font-size: 16px;
+    line-height: 1.28;
+  }
+
+  .hero-text a,
+  .ship-text a,
+  .card a {
+    font-size: 18px;
+  }
+
+  .ship-menu,
+  .ship-text,
+  .crew,
+  .mission-text,
+  .foot-left {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .ship-img-box,
+  .mission-left {
+    min-height: 260px;
+  }
+
+  .mission-right {
+    min-height: 520px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.68) 45%, rgba(0, 0, 0, 0.92) 100%);
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .card h3 {
+    font-size: 22px;
+  }
+
+  .mission-text {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  .foot-left {
+    padding-top: 48px;
+  }
+
+  .foot-right {
+    min-height: 420px;
+  }
+
+  .form {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: calc(100% - 32px);
+    max-width: none;
+    margin: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .time-numbers {
+    font-size: 22px;
+  }
+
+  .time-labels {
+    width: min(223px, 100%);
+    font-size: 9px;
+  }
+
+  .hero-text {
+    padding-bottom: 190px;
+  }
+
+  .hero-text h1,
+  .ship-text h2,
+  .title h2,
+  .mission-text h2,
+  .foot-left h2 {
+    font-size: 24px;
+  }
+
+  .form {
+    padding: 18px;
+    gap: 18px;
+  }
+
+  @media (max-width: 420px) {
+
+  .logo {
+    width: 55px;
+    height: 54px;
+  }
+
+    header h1 a {
+    font-size: 30px;
+    }
+  }
+}

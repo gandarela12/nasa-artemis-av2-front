@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Prova escolhida como modelo foi do aluno MARCOS ANTONIO SILVA MENEZES da turma de BES fiz pequenos ajustes Boa prova... Sucesso!!! -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Nasa - Artemis II</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS do Site -->
+      <link rel="stylesheet" href="css/styles.css" />
+    
+    <!-- Favicon para as diferentes plataformas -->
+      <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+      <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+      <link rel="shortcut icon" href="images/favicon.ico" />
+      <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    
+    
+    <!-- Ícone do Menu -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+    <!-- Sugestão coloque aqui o Java Script para o Menu -->
+    <script>
+      function toggleMenu() {
+        var nav = document.getElementById("myTopnav");
+        nav.classList.toggle("responsive");
+      }
+    </script>
+
+    <!-- Sugestão coloque aqui o Java Script do Relógio -->
+    <script>
+      function startClock() {
+        var totalSeconds = 6 * 86400 + 20 * 3600 + 21 * 60 + 20;
+
+        var daysEl = document.getElementById("days");
+        var hoursEl = document.getElementById("hours");
+        var minutesEl = document.getElementById("minutes");
+        var secondsEl = document.getElementById("seconds");
+
+        setInterval(function () {
+          if (totalSeconds <= 0) return;
+          totalSeconds--;
+
+          var d = Math.floor(totalSeconds / 86400);
+          var h = Math.floor((totalSeconds % 86400) / 3600);
+          var m = Math.floor((totalSeconds % 3600) / 60);
+          var s = totalSeconds % 60;
+
+          daysEl.textContent = String(d).padStart(2, "0");
+          hoursEl.textContent = String(h).padStart(2, "0");
+          minutesEl.textContent = String(m).padStart(2, "0");
+          secondsEl.textContent = String(s).padStart(2, "0");
+        }, 1000);
+      }
+
+      document.addEventListener("DOMContentLoaded", startClock);
+    </script>
+
+
+  </head>
+  <body>
+    <div class="site">
+      <header class="top" id="overview">
+        
+        <div class="menu">
+          <div class="logo-wrap">
+            <img class="logo" src="images/artemis-logo.svg" alt="Logo Artemis II" />
+            <h1><a href="#">Artemis II</a></h1>
+            <!-- Botão do Menu -->
+            <a class="icon" onclick="toggleMenu()">
+            <i class="fa fa-bars"></i></a>
+          </div>
+          <!-- Menu -->
+          <nav class="links" id="myTopnav">
+            <ul>
+              <li><a class="on" href="#overview">Overview</a></li>
+              <li><a href="#crew">Crew</a></li>
+              <li><a href="#spacecraft">Orion Spacecraft</a></li>
+              <li><a href="#multimedia">Multimedia</a></li>
+            </ul>
+          </nav>
+
+          <!-- Barra de Busca -->
+          <form class="search" role="search">
+            <input type="search" placeholder="Search" aria-label="Search" />
+            <button type="submit" aria-label="Buscar">&#8981;</button>
+          </form>
+        </div>
+
+        <div class="time-box">
+          <p class="time-title">Artemis II Mission Elapsed Time</p>
+
+          <div class="time-numbers" aria-live="polite">
+            <span id="days">06</span>
+            <span>:</span>
+            <span id="hours">20</span>
+            <span>:</span>
+            <span id="minutes">21</span>
+            <span>:</span>
+            <span id="seconds">20</span>
+          </div>
+
+          <div class="time-labels" aria-hidden="true">
+            <span>DAYS</span>
+            <span>HRS</span>
+            <span>MINS</span>
+            <span>SECS</span>
+          </div>
+
+          <p class="time-date">Apr 01, 2026 22:35 UTC</p>
+          <p class="time-date">Test Date - Jun  05, 2026 07:00 UTC</p>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <img
+            class="hero-img"
+            src="images/hero-crew.png"
+            alt="Tripulação da missão Artemis II"
+          />
+
+          <div class="hero-shadow"></div>
+
+          <div class="hero-text">
+            <h1>Our Artemis II Crew</h1>
+            <p>
+              Meet the astronauts who will venture around the Moon on Artemis II, the first crewed
+              flight aboard NASA&apos;s human deep space capabilities, paving the way for future lunar
+              surface missions.
+            </p>
+            <a href="#crew">Forging New Frontiers about Our Artemis II Crew</a>
+          </div>
+        </section>
+
+        <section class="ship">
+          <div class="ship-menu">
+            <button class="tab" type="button" >The Spacecraft</button>
+            <button class="tab" type="button" >The Rocket</button>
+            <button class="tab" type="button" >The Ground Systems</button>
+            <button class="tab" type="science" >The Ground Systems>The Science</button>
+          </div>
+
+        <div id="spacecraft" class="tabcontent">
+          <div class="ship-box">
+            <div class="ship-text">
+              <h2>NASA&apos;s Newest Spacecraft</h2>
+              <p class="bold">
+                Orion is developed to be capable of sending astronauts to the Moon and is a crucial
+                step toward eventually sending crews on to Mars.
+              </p>
+              <p>
+                The Orion spacecraft will serve as the exploration vehicle that will carry and
+                sustain the crew on Artemis missions to the Moon and return them safely to Earth.
+                Orion will launch on NASA&apos;s new heavy-lift rocket, the SLS (Space Launch System).
+              </p>
+              <a href="#multimedia">About Orion</a>
+            </div>
+
+            <div class="ship-img-box">
+              <img
+                class="ship-img"
+                src="images/orion-rocket.png"
+                alt="Orion spacecraft"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div id="rocket" class="tabcontent">
+          <div class="ship-box">
+            <div class="ship-text">
+              <h2>The Rocket</h2>
+              <p class="bold">
+                A Single Launch
+              </p>
+              <p>
+                Offering more payload mass, volume, and departure energy than any other single rocket, SLS (Space Launch System) can support a range of mission objectives.
+
+Combining power and capability, NASA’s SLS (Space Launch System) rocket is part of NASA’s backbone for deep space exploration and Artemis. SLS is the only rocket that can send Orion, astronauts, and cargo directly to the Moon in a single launch.
+              </p>
+              <a href="#multimedia">About the Space Launch System</a>
+            </div>
+
+            <div class="ship-img-box">
+              <img
+                class="ship-img"
+                src="images/rocket.webp"
+                alt="Orion spacecraft"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div id="ground" class="tabcontent">
+          <div class="ship-box">
+            <div class="ship-text">
+              <h2>The Ground Systems</h2>
+              <p class="bold">
+                The Infrastructure
+              </p>
+              <p>
+                Preparing the infrastructure to support NASA’s SLS (Space Launch System) rocket and Orion spacecraft.
+
+Exploration Ground Systems, based at Kennedy Space Center in Florida, develops and operates the systems and facilities needed to process, launch, and recover rockets and spacecraft for NASA’s Artemis missions.
+              </p>
+              <a href="#multimedia">About Exploration Ground Systemsground
+              </a>
+            </div>
+
+            <div class="ship-img-box">
+              <img
+                class="ship-img"
+                src="images/ground.jpg"
+                alt="Orion spacecraft"
+              />
+            </div>
+           </div>
+        </div>
+
+        <div id="science" class="tabcontent">
+          <div class="ship-box">
+            <div class="ship-text">
+              <h2>The Science</h2>
+              <p class="bold">
+                What We’ll Learn
+              </p>
+              <p>
+                Artemis II science operations will lay the foundation for safe and efficient human exploration of the Moon and Mars.
+
+The Artemis II mission will carry astronauts farther from Earth and closer to the Moon than any human has been in over half a century. From this unique vantage point and environment, the Artemis II crew will work with scientists on Earth to facilitate science investigations to inform future human spaceflight missions.
+              </p>
+              <a href="#multimedia">About the Science</a>
+            </div>
+
+            <div class="ship-img-box">
+              <img
+                class="ship-img"
+                src="images/science.jpg"
+                alt="Orion spacecraft"
+              />
+            </div>
+          </div>
+        </div>
+
+      <!-- Sugestão coloque aqui o JS das Abas-->
+        <script>
+          (function () {
+            var tabs = document.querySelectorAll(".tab");
+            var contents = document.querySelectorAll(".tabcontent");
+            var contentIds = ["spacecraft", "rocket", "ground", "science"];
+
+            function openTab(index) {
+              for (var i = 0; i < contents.length; i++) {
+                contents[i].style.display = "none";
+              }
+              for (var i = 0; i < tabs.length; i++) {
+                tabs[i].classList.remove("on");
+              }
+              document.getElementById(contentIds[index]).style.display = "block";
+              tabs[index].classList.add("on");
+            }
+
+            tabs.forEach(function (tab, index) {
+              tab.addEventListener("click", function () {
+                openTab(index);
+              });
+            });
+
+            openTab(0);
+          })();
+        </script>
+
+
+        </section>
+
+        <section class="crew" id="crew">
+          <div class="title">
+            <h2>Meet the Crew</h2>
+            <p>
+              These explorers represent the best of humanity, daring to forge new frontiers in
+              space on behalf of all of humanity.
+            </p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="photo photo-1">
+                <img src="images/reid-wiseman.png" alt="Reid Wiseman" />
+              </div>
+              <h3>Reid Wiseman</h3>
+              <p>Commander</p>
+              <a href="#footer">Bio and More on Reid</a>
+            </article>
+
+            <article class="card">
+              <div class="photo photo-2">
+                <img src="images/victor-glover.png" alt="Victor Glover" />
+              </div>
+              <h3>Victor Glover</h3>
+              <p>Pilot</p>
+              <a href="#footer">Bio and More on Victor</a>
+            </article>
+
+            <article class="card">
+              <div class="photo photo-3">
+                <img src="images/christina-koch.png" alt="Christina Koch" />
+              </div>
+              <h3>Christina Koch</h3>
+              <p>Mission Specialist</p>
+              <a href="#footer">Bio and More on Christina</a>
+            </article>
+
+            <article class="card">
+              <div class="photo photo-4">
+                <img src="images/jeremy-hansen.png" alt="Jeremy Hansen" />
+              </div>
+              <h3>Jeremy Hansen</h3>
+              <p>Commander</p>
+              <a href="#footer">Bio and More on Jeremy</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="mission" id="multimedia">
+          <div class="mission-left">
+            <img
+              class="mission-img"
+              src="images/moon-mission.jpg"
+              alt="Moon mission"
+            />
+          </div>
+
+          <div class="mission-right">
+            <div class="mission-text">
+              <h2>A Bold Mission</h2>
+              <p>
+                The crew of four astronauts will lift off on the approximately 10-day mission from
+                Launch Complex 39B at NASA&apos;s Kennedy Space Center in Florida, blazing beyond
+                Earth&apos;s grasp atop the agency&apos;s mega Moon rocket. Over the course of about two
+                days, they will check out Orion&apos;s systems and perform a targeting demonstration test
+                relatively close to Earth before then beginning the trek toward the Moon.
+              </p>
+              <p>
+                Orion&apos;s European-built service module will give the spacecraft the big push needed
+                to break free from Earth orbit set course for the Moon. This trans-lunar injection
+                burn will send the astronauts on an outbound trip of about four days, taking them
+                around the far side of the Moon, where they will ultimately create a figure eight
+                extending more than 230,000 miles from Earth. At their max distance, the crew will
+                fly 4,600 miles beyond the Moon. During the approximate four-day return trip, the
+                astronauts will continue to evaluate the spacecraft&apos;s systems.
+              </p>
+              <p>
+                Instead of requiring propulsion on the return, this fuel-efficient trajectory
+                harnesses the Earth-Moon gravity field, ensuring that after its trip around the far
+                side of the Moon Orion will be pulled back naturally by Earth&apos;s gravity for the free
+                return portion of the mission.
+              </p>
+              <p>
+                The crew will endure the high-speed, high-temperature reentry through Earth&apos;s
+                atmosphere before splashing down in the Pacific Ocean off the coast of San Diego,
+                where they will be met by a recovery team of NASA and Department of Defense personnel
+                who will bring them back to shore.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="foot" id="footer">
+        <div class="foot-left">
+          <img
+            class="nasa"
+            src="images/nasa-logo.svg"
+            alt="NASA logo"
+          />
+
+          <h2>National Aeronautics and Space Administration</h2>
+          <p>
+            NASA explores the unknown in air and space, innovates for the benefit of humanity, and
+            inspires the world through discovery.
+          </p>
+          <a href="#overview">About NASA&apos;s Mission</a>
+          <a href="#overview">Join Us</a>
+        </div>
+
+        <div class="foot-right">
+          <img
+            class="foot-bg"
+            src="images/footer-moon.jpg"
+            alt="Lua vista da missão Artemis"
+          />
+        
+          
+      <form class="form" name="form1" id="form1">
+          <label>Destination</label> 
+          <select name="subject" id="subject">
+            <option value="" selected="selected">Select subject</option>
+          </select>
+
+          <label>Mission</label> 
+          <select name="topic" id="topic">
+            <option value="" selected="selected">Please select subject first</option>
+          </select>
+
+          <label>Spaceships</label> 
+          <select name="chapter" id="chapter">
+            <option value="" selected="selected">Please select topic first</option>
+          </select>
+
+        <input type="submit" value="Submit">  
+      </form>
+
+
+
+        </div>
+      </footer>
+    </div>
+
+    <!-- Sugestões JS do Formulário aqui -->
+      <script>
+        (function () {
+          var data = {
+            "Moon": {
+              "Artemis I": ["Orion (uncrewed)"],
+              "Artemis II": ["Orion"],
+              "Artemis III": ["Orion", "Starship HLS"]
+            },
+            "Mars": {
+              "Mars 2020": ["Perseverance Rover"],
+              "Mars Sample Return": ["Earth Return Orbiter", "Sample Retrieval Lander"]
+            },
+            "ISS": {
+              "Crew Dragon": ["Dragon Endurance", "Dragon Endeavour", "Dragon Freedom"],
+              "Starliner": ["Calypso"]
+            }
+          };
+
+          var subject = document.getElementById("subject");
+          var topic = document.getElementById("topic");
+          var chapter = document.getElementById("chapter");
+
+          for (var dest in data) {
+            var opt = document.createElement("option");
+            opt.value = dest;
+            opt.textContent = dest;
+            subject.appendChild(opt);
+          }
+
+          subject.addEventListener("change", function () {
+            topic.innerHTML = '<option value="" selected>Select mission</option>';
+            chapter.innerHTML = '<option value="" selected>Please select mission first</option>';
+
+            var missions = data[subject.value];
+            if (missions) {
+              for (var m in missions) {
+                var opt = document.createElement("option");
+                opt.value = m;
+                opt.textContent = m;
+                topic.appendChild(opt);
+              }
+            }
+          });
+
+          topic.addEventListener("change", function () {
+            chapter.innerHTML = '<option value="" selected>Select spaceship</option>';
+
+            var missions = data[subject.value];
+            if (missions && missions[topic.value]) {
+              missions[topic.value].forEach(function (ship) {
+                var opt = document.createElement("option");
+                opt.value = ship;
+                opt.textContent = ship;
+                chapter.appendChild(opt);
+              });
+            }
+          });
+        })();
+      </script>
+    
+  </body>
+</html>
